@@ -24,3 +24,4 @@ Java programs covering fundamentals, data structures and algorithms.
   - [Part 2](arrays/part2)
 - [Basic Sorting Algorithms](sorting)
 - [Two-Dimensional (2D) Arrays](twodarrays)
+- [Bit Manipulation](bitmanipulation)
